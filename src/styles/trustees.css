@@ -12,10 +12,10 @@
   display: flex;
   flex-direction: column;
   text-align: center;
-  
   background: var(--lake-mid);
-  padding: 1.2rem;
-  gap: 2.5rem;
+  gap: 1.5rem;
+  padding-top: 0.5rem;
+  width: 30%;
 }
 .trustees-items > li{
   list-style: none;
@@ -49,7 +49,7 @@
   margin-bottom: 0.5rem;
   gap: 0.2rem;
 }
-.trustees-about {
+.trustees-about, .trustees-meet {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
